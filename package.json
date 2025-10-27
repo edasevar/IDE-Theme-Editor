@@ -1,0 +1,40 @@
+{
+	"name": "ide-theme-editor",
+	"displayName": "IDE Theme Editor",
+	"description": "Double pane IDE theme editor for VS Code with Colors, Semantics, Tokens; live preview; JSON/VSIX/CSS import/export.",
+	"version": "0.0.1",
+	"publisher": "edasevar",
+	"engines": {
+		"vscode": "^1.89.0"
+	},
+	"categories": [
+		"Other"
+	],
+	"activationEvents": [
+		"onCommand:themeEditor.open"
+	],
+	"main": "./out/extension.js",
+	"contributes": {
+		"commands": [
+			{
+				"command": "themeEditor.open",
+				"title": "Theme Editor: Open"
+			}
+		]
+	},
+	"scripts": {
+		"vscode:prepublish": "npm run build",
+		"build": "tsc -p ./",
+		"watch": "tsc -w -p ./",
+		"package": "vsce package"
+	},
+	"dependencies": {
+		"jszip": "^3.10.1"
+	},
+	"devDependencies": {
+		"@types/node": "^24.9.1",
+		"@types/vscode": "^1.105.0",
+		"typescript": "^5.9.3",
+		"vsce": "^2.15.0"
+	}
+}
